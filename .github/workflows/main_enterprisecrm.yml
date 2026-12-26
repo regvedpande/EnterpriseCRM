@@ -24,7 +24,7 @@ jobs:
         shell: pwsh
         run: |
           $publish = Join-Path $env:RUNNER_TEMP 'enterprisecrm-publish'
-          msbuild BestEmployeeManagement/BestEmployeeManagement.csproj /m /p:Configuration=Release /p:DeployOnBuild=true /p:WebPublishMethod=FileSystem /p:publishUrl="$publish"
+          msbuild BestEmployeeManagement/BestEmployeeManagement.csproj /m "/t:Build;WebPublish" /p:Configuration=Release /p:WebPublishMethod=FileSystem "/p:publishUrl=$publish" /p:AutoParameterizationWebConfigConnectionStrings=false
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           if (-not (Test-Path (Join-Path $publish 'Web.config'))) { throw 'Expected Web.config not found in published app' }
           if (-not (Test-Path (Join-Path $publish 'bin/BestEmployeeManagement.dll'))) { throw 'Expected application assembly not found in published app' }
