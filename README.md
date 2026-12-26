@@ -1,8 +1,21 @@
+![EnterpriseCRM — LEGACY EMPLOYEE OPERATIONS](docs/portfolio/cover.svg)
+
 # EnterpriseCRM | Legacy Employee Operations
 
-**C# · ASP.NET MVC 5 · .NET Framework 4.7.2**
+`C#` &nbsp; `ASP.NET MVC 5` &nbsp; `.NET Framework 4.7.2`
 
 A legacy line-of-business web application with employee, account and login controllers, Razor views and a data access layer.
+
+[Explore the source](#explore-the-source) · [Project notes](#project-notes) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Legacy project | What to explore |
+| :--- | :--- |
+| **Employee controllers** | Razor views |
+| **Data access layer** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -15,4 +28,6 @@ A legacy line-of-business web application with employee, account and login contr
 
 Open the solution in Visual Studio on Windows, restore NuGet packages, and configure a development database. The inspected source is a legacy MVC project, not the previously described .NET 8 CRM architecture.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
